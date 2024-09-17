@@ -23,9 +23,8 @@ A hard-coded list of words used to fill in a variable in the KSC text when a Pok
 
 ## GIM: Generic Image
 Common image format used in PlayStation games. Can be converted to and from other common formats like .png using GimConv.
-### Usage:
-```cmd
 
+```cmd
 GimConv.exe FILE.GIM -o FILE.png
 ```
 
@@ -39,4 +38,4 @@ Mostly used by Pokepi character models. It is not known how to open these outsid
 Contents of the `/USRDIR/data/sound/` folders. It is not known how to open these outside of the game.
 
 ## PRX: PlayStation Runtime Library
-Contents of the `/USRDIR/prx/` folder are binary code files probably used in other PlayStation games. They are referenced in `BOOT.BIN` and contain
+Contents of the `/USRDIR/prx/` folder are binary code files probably used in other PlayStation games. They are referenced in `BOOT.BIN` and mostly contain code for the audio engine and ad-hoc networking.
