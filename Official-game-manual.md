@@ -1,0 +1,19 @@
+This is the original instruction booklet that came with Doko Demo Issyo Portable. Each page has been scanned as an image and put through Google Translate to make it readable in English. Some translations may be inaccurate. You can find the original Japanese images including some extra pages [here on Google Drive](https://drive.google.com/drive/folders/1CkG9QS-r1vxx2QvmH_-pk-ZWq5dHjm0p).
+
+This instruction booklet is © Sony Computer Entertainment Inc. and BeXide Inc. and its use here is covered by Fair Dealing exceptions in Australia for [research or study](https://www8.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html) or [criticism or review](https://www8.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s41.html) purposes, and Fair Use laws in the United States.
+
+![001](https://github.com/user-attachments/assets/4fd666af-11db-48a2-84e7-7074da4a8687)
+![002](https://github.com/user-attachments/assets/d72ac91b-724d-439e-9ed6-152588b765e0)
+![003](https://github.com/user-attachments/assets/b8257690-2d24-4595-a2b6-c4800f3e2e60)
+![004](https://github.com/user-attachments/assets/63a0cfda-3607-4310-83b5-b2ac85fe2d58)
+![005](https://github.com/user-attachments/assets/657649b4-bd18-430b-bb3e-9870dbcd1b9a)
+![006](https://github.com/user-attachments/assets/b2cbbcec-4423-4514-9ab4-6711678cbd5c)
+![007](https://github.com/user-attachments/assets/737a4be2-94f5-442c-a010-bbadef6ead43)
+![008](https://github.com/user-attachments/assets/ccb8f99f-0ea0-4330-b574-1bd5af5f1e96)
+![009](https://github.com/user-attachments/assets/ba9b0339-5ffa-458e-bd68-a0ac528a18d9)
+![010](https://github.com/user-attachments/assets/117a34b0-1cdd-41c9-98da-dc27bd8f5789)
+![011](https://github.com/user-attachments/assets/11cb21d8-9359-4e5c-82ea-6f54c693dfc7)
+![012](https://github.com/user-attachments/assets/bfabc18e-612c-4ff1-bf9d-2ed7ac6faf61)
+![013](https://github.com/user-attachments/assets/696f423d-1fa5-4adf-96cb-14e38dbae666)
+![014](https://github.com/user-attachments/assets/31bfabca-60fa-41ee-b079-925e58f3bb7c)
+![015](https://github.com/user-attachments/assets/4294ffa8-4af3-447f-91f9-e3b72b8ec815)
