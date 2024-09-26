@@ -1,6 +1,6 @@
 This is the original instruction booklet that came with Doko Demo Issyo Portable. Each page has been scanned as an image and put through Google Translate to make it readable in English. Some translations may be inaccurate. You can find the original Japanese images including some extra pages [here on Google Drive](https://drive.google.com/drive/folders/1CkG9QS-r1vxx2QvmH_-pk-ZWq5dHjm0p).
 
-This instruction booklet is © Sony Computer Entertainment Inc. and BeXide Inc. and its use here is covered by Fair Dealing exceptions in Australia for [research or study](https://www8.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html) or [criticism or review](https://www8.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s41.html) purposes, and Fair Use laws in the United States.
+> TODO: Recreate the manual images in GIMP and fix inaccurate translations so it doesn't look like AI-generated slop.
 
 ![001](https://github.com/user-attachments/assets/4fd666af-11db-48a2-84e7-7074da4a8687)
 ### Page 4-5: Doko Demo Issyo
@@ -28,3 +28,5 @@ This instruction booklet is © Sony Computer Entertainment Inc. and BeXide Inc. 
 ![014](https://github.com/user-attachments/assets/31bfabca-60fa-41ee-b079-925e58f3bb7c)
 ### Page 30: Staff roll
 ![015](https://github.com/user-attachments/assets/4294ffa8-4af3-447f-91f9-e3b72b8ec815)
+
+This instruction booklet is © Sony Computer Entertainment Inc. and BeXide Inc. and its use here is covered by Fair Dealing exceptions in Australia for [research or study](https://www8.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s40.html) or [criticism or review](https://www8.austlii.edu.au/cgi-bin/viewdoc/au/legis/cth/consol_act/ca1968133/s41.html) purposes, and similar Fair Use laws in the United States.
