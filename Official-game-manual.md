@@ -1,12 +1,12 @@
 This is the original instruction booklet that came with Doko Demo Issyo Portable. Each page has been scanned as an image and put through Google Translate to make it readable in English. Some translations may be inaccurate. You can find the original Japanese images including some extra pages [here on Google Drive](https://drive.google.com/drive/folders/1CkG9QS-r1vxx2QvmH_-pk-ZWq5dHjm0p).
 
-> TODO: Recreate the manual images in GIMP and fix inaccurate translations so it doesn't look like AI-generated slop.
+<!-- TODO: Recreate the manual images in GIMP and fix inaccurate translations so it doesn't look like slop -->
 
-![001](https://github.com/user-attachments/assets/4fd666af-11db-48a2-84e7-7074da4a8687)
+![001](https://github.com/user-attachments/assets/b74b57de-2307-42d3-be69-aa383f355f81)
 ### Page 4-5: Doko Demo Issyo
-![002](https://github.com/user-attachments/assets/d72ac91b-724d-439e-9ed6-152588b765e0)
+![002](https://github.com/user-attachments/assets/355edfef-fd02-449d-a5fa-71d14a897d94)
 ### Page 6-7: Before playing with Pokepi
-![003](https://github.com/user-attachments/assets/b8257690-2d24-4595-a2b6-c4800f3e2e60)
+![003](https://github.com/user-attachments/assets/a42b7f9b-4cea-4cd2-96e7-057afe6f49dd)
 ### Page 8-9: Meet Pokepi
 ![004](https://github.com/user-attachments/assets/63a0cfda-3607-4310-83b5-b2ac85fe2d58)
 ### Page 10-11: How to operate
